@@ -1,0 +1,28 @@
+Statistici blocari DNS
+Total cereri blocate: 475
+
+Numar aparitii pe keyword (cheie în domeniu):
+  google: 247
+  facebook: 0
+  amazon: 55
+  microsoft: 0
+  apple: 10
+  youtube: 0
+  twitter: 0
+  linkedin: 0
+  instagram: 0
+  netflix: 0
+  doubleclick: 103
+  adsense: 0
+  adservice: 46
+  adroll: 0
+  taboola: 0
+  outbrain: 0
+  revcontent: 0
+  ads: 108
+  ad: 215
+  banner: 0
+  sponsored: 0
+  tracking: 0
+
+Cea mai frecventa cheie este google cu 247 de aparitii, iar cea mai rara este apple cu 10 aparitii. Date luate din fisierul blocklist cu domeniile blocate
